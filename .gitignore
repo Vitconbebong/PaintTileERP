@@ -1,0 +1,13 @@
+# Bỏ qua các thư mục build rác
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+
+# Bỏ qua file cấu hình chứa mật khẩu DB
+appsettings.json
+appsettings.Development.json
+
+# Bỏ qua file user cụ thể của Visual Studio
+*.user
+*.suo

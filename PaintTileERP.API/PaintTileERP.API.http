@@ -1,0 +1,6 @@
+@PaintTileERP.API_HostAddress = http://localhost:5088
+
+GET {{PaintTileERP.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

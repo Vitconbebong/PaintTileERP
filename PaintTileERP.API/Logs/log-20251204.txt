@@ -1,0 +1,278 @@
+2025-12-04 23:49:58.964 +07:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-12-04 23:49:59.024 +07:00 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-12-04 23:49:59.117 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Units] AS [u]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-12-04 23:49:59.123 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-12-04 23:49:59.128 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Warehouses] AS [w]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-12-04 23:49:59.132 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Roles] AS [r]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-12-04 23:49:59.134 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-12-04 23:49:59.137 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Suppliers] AS [s]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-12-04 23:49:59.141 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Brands] AS [b]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-12-04 23:49:59.165 +07:00 [INF] User profile is available. Using 'C:\Users\Admin\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-04 23:49:59.365 +07:00 [INF] Now listening on: https://localhost:7022
+2025-12-04 23:49:59.366 +07:00 [INF] Now listening on: http://localhost:5088
+2025-12-04 23:49:59.422 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-04 23:49:59.423 +07:00 [INF] Hosting environment: Development
+2025-12-04 23:49:59.426 +07:00 [INF] Content root path: D:\appweb\PaintTileERP\PaintTileERP.API
+2025-12-04 23:50:02.462 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/index.html - null null
+2025-12-04 23:50:02.648 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/index.html - 200 null text/html;charset=utf-8 192.155ms
+2025-12-04 23:50:02.664 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-04 23:50:02.666 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/_vs/browserLink - null null
+2025-12-04 23:50:02.681 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/_framework/aspnetcore-browser-refresh.js - 200 16517 application/javascript; charset=utf-8 16.352ms
+2025-12-04 23:50:02.762 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/_vs/browserLink - 200 null text/javascript; charset=UTF-8 97.4033ms
+2025-12-04 23:50:02.931 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/v1/swagger.json - null null
+2025-12-04 23:50:02.978 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 47.0312ms
+2025-12-04 23:50:22.612 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7022/api/Auth/login - null null
+2025-12-04 23:50:22.626 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:22.629 +07:00 [INF] HTTP OPTIONS /api/Auth/login responded 204 in 5.4946 ms
+2025-12-04 23:50:22.630 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7022/api/Auth/login - 204 null null 18.0627ms
+2025-12-04 23:50:22.632 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7022/api/Auth/login - application/json 40
+2025-12-04 23:50:22.636 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:23.253 +07:00 [INF] Executing endpoint 'PaintTileERP.API.Controllers.AuthController.Login (PaintTileERP.API)'
+2025-12-04 23:50:23.269 +07:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(PaintTileERP.Application.DTOs.Auth.LoginRequest) on controller PaintTileERP.API.Controllers.AuthController (PaintTileERP.API).
+2025-12-04 23:50:23.461 +07:00 [INF] Executed DbCommand (67ms) [Parameters=[@__request_Username_0='?' (Size = 50) (DbType = AnsiString)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[RoleId], [u].[Username], [r].[Id], [r].[Description], [r].[RoleName]
+FROM [Users] AS [u]
+LEFT JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+WHERE [u].[Username] = @__request_Username_0
+2025-12-04 23:50:23.770 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (Size = 200), @p1='?' (DbType = DateTime), @p2='?' (Size = 50) (DbType = AnsiString), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 50) (DbType = AnsiString), @p6='?' (Size = 50) (DbType = AnsiString), @p7='?' (DbType = Int32), @p8='?' (DbType = DateTime), @p9='?' (Size = 50), @p10='?' (DbType = DateTime), @p11='?' (DbType = DateTime), @p12='?' (Size = 500), @p13='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [AuditLogs] ([Action], [CreatedDate], [IPAddress], [NewValues], [OldValues], [RecordId], [TableName], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+INSERT INTO [RefreshTokens] ([CreatedAt], [CreatedByIp], [ExpiresAt], [RevokedAt], [Token], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p8, @p9, @p10, @p11, @p12, @p13);
+2025-12-04 23:50:23.803 +07:00 [INF] Executing OkObjectResult, writing value of type 'PaintTileERP.Application.DTOs.Auth.AuthResponse'.
+2025-12-04 23:50:23.808 +07:00 [INF] Executed action PaintTileERP.API.Controllers.AuthController.Login (PaintTileERP.API) in 535.9158ms
+2025-12-04 23:50:23.810 +07:00 [INF] Executed endpoint 'PaintTileERP.API.Controllers.AuthController.Login (PaintTileERP.API)'
+2025-12-04 23:50:23.811 +07:00 [INF] HTTP POST /api/Auth/login responded 200 in 1175.5608 ms
+2025-12-04 23:50:23.814 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7022/api/Auth/login - 200 null application/json; charset=utf-8 1182.1675ms
+2025-12-04 23:50:27.531 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7022/api/MasterData/units - null null
+2025-12-04 23:50:27.531 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7022/api/MasterData/categories - null null
+2025-12-04 23:50:27.531 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7022/api/Products - null null
+2025-12-04 23:50:27.531 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7022/api/MasterData/brands - null null
+2025-12-04 23:50:27.535 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:27.536 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:27.537 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:27.539 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:27.540 +07:00 [INF] HTTP OPTIONS /api/MasterData/units responded 204 in 5.3943 ms
+2025-12-04 23:50:27.540 +07:00 [INF] HTTP OPTIONS /api/MasterData/categories responded 204 in 3.7628 ms
+2025-12-04 23:50:27.541 +07:00 [INF] HTTP OPTIONS /api/Products responded 204 in 3.4173 ms
+2025-12-04 23:50:27.541 +07:00 [INF] HTTP OPTIONS /api/MasterData/brands responded 204 in 2.2520 ms
+2025-12-04 23:50:27.547 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7022/api/Products - 204 null null 15.8282ms
+2025-12-04 23:50:27.550 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/api/MasterData/categories - null null
+2025-12-04 23:50:27.549 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/api/MasterData/units - null null
+2025-12-04 23:50:27.549 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7022/api/MasterData/brands - 204 null null 17.5998ms
+2025-12-04 23:50:27.545 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7022/api/MasterData/categories - 204 null null 14.2168ms
+2025-12-04 23:50:27.553 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/api/Products - null null
+2025-12-04 23:50:27.543 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7022/api/MasterData/units - 204 null null 11.9752ms
+2025-12-04 23:50:27.560 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/api/MasterData/brands - null null
+2025-12-04 23:50:27.565 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:27.566 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:27.571 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:27.575 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:27.608 +07:00 [INF] Executing endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetBrands (PaintTileERP.API)'
+2025-12-04 23:50:27.608 +07:00 [INF] Executing endpoint 'PaintTileERP.API.Controllers.ProductsController.GetAll (PaintTileERP.API)'
+2025-12-04 23:50:27.608 +07:00 [INF] Executing endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetCategories (PaintTileERP.API)'
+2025-12-04 23:50:27.608 +07:00 [INF] Executing endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetUnits (PaintTileERP.API)'
+2025-12-04 23:50:27.612 +07:00 [INF] Route matched with {action = "GetBrands", controller = "MasterData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetBrands() on controller PaintTileERP.API.Controllers.MasterDataController (PaintTileERP.API).
+2025-12-04 23:50:27.612 +07:00 [INF] Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller PaintTileERP.API.Controllers.ProductsController (PaintTileERP.API).
+2025-12-04 23:50:27.613 +07:00 [INF] Route matched with {action = "GetCategories", controller = "MasterData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetCategories() on controller PaintTileERP.API.Controllers.MasterDataController (PaintTileERP.API).
+2025-12-04 23:50:27.614 +07:00 [INF] Route matched with {action = "GetUnits", controller = "MasterData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUnits() on controller PaintTileERP.API.Controllers.MasterDataController (PaintTileERP.API).
+2025-12-04 23:50:27.661 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [b].[Id], [b].[BrandName], [b].[IsDeleted], [b].[Origin]
+FROM [Brands] AS [b]
+WHERE [b].[IsDeleted] <> CAST(1 AS bit) OR [b].[IsDeleted] IS NULL
+2025-12-04 23:50:27.678 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[Description], [u].[IsDeleted], [u].[UnitName]
+FROM [Units] AS [u]
+WHERE [u].[IsDeleted] <> CAST(1 AS bit) OR [u].[IsDeleted] IS NULL
+2025-12-04 23:50:27.680 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[CategoryName], [c].[IsDeleted], [c].[ParentId], [c].[Slug]
+FROM [Categories] AS [c]
+WHERE [c].[IsDeleted] <> CAST(1 AS bit) OR [c].[IsDeleted] IS NULL
+2025-12-04 23:50:27.692 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[PaintTileERP.Domain.Entities.Brand, PaintTileERP.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-04 23:50:27.700 +07:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[AttributesJson], [p].[BaseUnitId], [p].[BrandId], [p].[CategoryId], [p].[CreatedDate], [p].[ImageThumbnail], [p].[ImportPrice], [p].[IsActive], [p].[IsDeleted], [p].[ProductName], [p].[RetailPrice], [p].[RowVersion], [p].[SKU], [p].[WholesalePrice], [c].[Id], [c].[CategoryName], [c].[IsDeleted], [c].[ParentId], [c].[Slug], [b].[Id], [b].[BrandName], [b].[IsDeleted], [b].[Origin], [u].[Id], [u].[Description], [u].[IsDeleted], [u].[UnitName]
+FROM [Products] AS [p]
+LEFT JOIN [Categories] AS [c] ON [p].[CategoryId] = [c].[Id]
+LEFT JOIN [Brands] AS [b] ON [p].[BrandId] = [b].[Id]
+INNER JOIN [Units] AS [u] ON [p].[BaseUnitId] = [u].[Id]
+WHERE [p].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [p].[CreatedDate] DESC
+2025-12-04 23:50:27.702 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[PaintTileERP.Domain.Entities.Unit, PaintTileERP.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-04 23:50:27.702 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[PaintTileERP.Domain.Entities.Category, PaintTileERP.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-04 23:50:27.708 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[PaintTileERP.Domain.Entities.Product, PaintTileERP.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-04 23:50:27.726 +07:00 [INF] Executed action PaintTileERP.API.Controllers.MasterDataController.GetBrands (PaintTileERP.API) in 112.4508ms
+2025-12-04 23:50:27.726 +07:00 [INF] Executed action PaintTileERP.API.Controllers.MasterDataController.GetCategories (PaintTileERP.API) in 110.4419ms
+2025-12-04 23:50:27.727 +07:00 [INF] Executed action PaintTileERP.API.Controllers.MasterDataController.GetUnits (PaintTileERP.API) in 109.7331ms
+2025-12-04 23:50:27.727 +07:00 [INF] Executed endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetBrands (PaintTileERP.API)'
+2025-12-04 23:50:27.728 +07:00 [INF] Executed endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetCategories (PaintTileERP.API)'
+2025-12-04 23:50:27.729 +07:00 [INF] Executed endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetUnits (PaintTileERP.API)'
+2025-12-04 23:50:27.731 +07:00 [INF] Executed action PaintTileERP.API.Controllers.ProductsController.GetAll (PaintTileERP.API) in 116.1511ms
+2025-12-04 23:50:27.731 +07:00 [INF] HTTP GET /api/MasterData/categories responded 200 in 165.8434 ms
+2025-12-04 23:50:27.730 +07:00 [INF] HTTP GET /api/MasterData/brands responded 200 in 155.4998 ms
+2025-12-04 23:50:27.731 +07:00 [INF] HTTP GET /api/MasterData/units responded 200 in 165.5369 ms
+2025-12-04 23:50:27.733 +07:00 [INF] Executed endpoint 'PaintTileERP.API.Controllers.ProductsController.GetAll (PaintTileERP.API)'
+2025-12-04 23:50:27.734 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/api/MasterData/categories - 200 null application/json; charset=utf-8 184.9845ms
+2025-12-04 23:50:27.735 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/api/MasterData/brands - 200 null application/json; charset=utf-8 174.8934ms
+2025-12-04 23:50:27.736 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/api/MasterData/units - 200 null application/json; charset=utf-8 187.7138ms
+2025-12-04 23:50:27.737 +07:00 [INF] HTTP GET /api/Products responded 200 in 165.5320 ms
+2025-12-04 23:50:27.743 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/api/Products - 200 null application/json; charset=utf-8 189.4565ms
+2025-12-04 23:50:31.366 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7022/api/MasterData/warehouses - null null
+2025-12-04 23:50:31.366 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7022/api/MasterData/suppliers - null null
+2025-12-04 23:50:31.368 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:31.370 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:31.370 +07:00 [INF] HTTP OPTIONS /api/MasterData/warehouses responded 204 in 2.0456 ms
+2025-12-04 23:50:31.371 +07:00 [INF] HTTP OPTIONS /api/MasterData/suppliers responded 204 in 1.1806 ms
+2025-12-04 23:50:31.373 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7022/api/MasterData/warehouses - 204 null null 6.9423ms
+2025-12-04 23:50:31.375 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/api/MasterData/warehouses - null null
+2025-12-04 23:50:31.374 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7022/api/MasterData/suppliers - 204 null null 8.2434ms
+2025-12-04 23:50:31.377 +07:00 [INF] Request starting HTTP/2 GET https://localhost:7022/api/MasterData/suppliers - null null
+2025-12-04 23:50:31.380 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:31.386 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:50:31.387 +07:00 [INF] Executing endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetSuppliers (PaintTileERP.API)'
+2025-12-04 23:50:31.387 +07:00 [INF] Executing endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetWarehouses (PaintTileERP.API)'
+2025-12-04 23:50:31.390 +07:00 [INF] Route matched with {action = "GetWarehouses", controller = "MasterData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetWarehouses() on controller PaintTileERP.API.Controllers.MasterDataController (PaintTileERP.API).
+2025-12-04 23:50:31.391 +07:00 [INF] Route matched with {action = "GetSuppliers", controller = "MasterData"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSuppliers() on controller PaintTileERP.API.Controllers.MasterDataController (PaintTileERP.API).
+2025-12-04 23:50:31.399 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [w].[Id], [w].[Address], [w].[IsDeleted], [w].[WarehouseName]
+FROM [Warehouses] AS [w]
+WHERE [w].[IsDeleted] <> CAST(1 AS bit) OR [w].[IsDeleted] IS NULL
+2025-12-04 23:50:31.402 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Address], [s].[ContactPhone], [s].[CurrentDebt], [s].[IsActive], [s].[IsDeleted], [s].[SupplierName], [s].[TaxCode]
+FROM [Suppliers] AS [s]
+WHERE [s].[IsDeleted] <> CAST(1 AS bit) OR [s].[IsDeleted] IS NULL
+2025-12-04 23:50:31.411 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[PaintTileERP.Domain.Entities.Warehouse, PaintTileERP.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-04 23:50:31.414 +07:00 [INF] Executed action PaintTileERP.API.Controllers.MasterDataController.GetWarehouses (PaintTileERP.API) in 22.451ms
+2025-12-04 23:50:31.415 +07:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[PaintTileERP.Domain.Entities.Supplier, PaintTileERP.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-04 23:50:31.415 +07:00 [INF] Executed endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetWarehouses (PaintTileERP.API)'
+2025-12-04 23:50:31.417 +07:00 [INF] HTTP GET /api/MasterData/warehouses responded 200 in 36.5340 ms
+2025-12-04 23:50:31.417 +07:00 [INF] Executed action PaintTileERP.API.Controllers.MasterDataController.GetSuppliers (PaintTileERP.API) in 24.2766ms
+2025-12-04 23:50:31.418 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/api/MasterData/warehouses - 200 null application/json; charset=utf-8 43.2836ms
+2025-12-04 23:50:31.419 +07:00 [INF] Executed endpoint 'PaintTileERP.API.Controllers.MasterDataController.GetSuppliers (PaintTileERP.API)'
+2025-12-04 23:50:31.423 +07:00 [INF] HTTP GET /api/MasterData/suppliers responded 200 in 37.1366 ms
+2025-12-04 23:50:31.424 +07:00 [INF] Request finished HTTP/2 GET https://localhost:7022/api/MasterData/suppliers - 200 null application/json; charset=utf-8 47.5286ms
+2025-12-04 23:51:30.156 +07:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7022/api/Inventory/import - null null
+2025-12-04 23:51:30.165 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:51:30.166 +07:00 [INF] HTTP OPTIONS /api/Inventory/import responded 204 in 0.6704 ms
+2025-12-04 23:51:30.167 +07:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7022/api/Inventory/import - 204 null null 10.5859ms
+2025-12-04 23:51:30.169 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7022/api/Inventory/import - application/json 180
+2025-12-04 23:51:30.172 +07:00 [INF] CORS policy execution successful.
+2025-12-04 23:51:30.173 +07:00 [INF] Executing endpoint 'PaintTileERP.API.Controllers.InventoryController.ImportStock (PaintTileERP.API)'
+2025-12-04 23:51:30.175 +07:00 [INF] Route matched with {action = "ImportStock", controller = "Inventory"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ImportStock(PaintTileERP.Application.DTOs.Inventory.ImportStockRequest) on controller PaintTileERP.API.Controllers.InventoryController (PaintTileERP.API).
+2025-12-04 23:51:30.208 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [w].[Id], [w].[Address], [w].[IsDeleted], [w].[WarehouseName]
+FROM [Warehouses] AS [w]
+WHERE [w].[Id] = @__p_0
+2025-12-04 23:51:30.218 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__productId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [p].[Id], [p].[AttributesJson], [p].[BaseUnitId], [p].[BrandId], [p].[CategoryId], [p].[CreatedDate], [p].[ImageThumbnail], [p].[ImportPrice], [p].[IsActive], [p].[IsDeleted], [p].[ProductName], [p].[RetailPrice], [p].[RowVersion], [p].[SKU], [p].[WholesalePrice], [u].[Id], [u].[Description], [u].[IsDeleted], [u].[UnitName]
+FROM [Products] AS [p]
+INNER JOIN [Units] AS [u] ON [p].[BaseUnitId] = [u].[Id]
+WHERE [p].[Id] = @__productId_0
+2025-12-04 23:51:30.256 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__8__locals2_item_ProductId_0='?' (DbType = Int32), @__8__locals2_item_BatchCode_1='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [p].[Id], [p].[BatchCode], [p].[ExpiryDate], [p].[IsDeleted], [p].[ManufacturingDate], [p].[Note], [p].[ProductId]
+FROM [ProductBatches] AS [p]
+WHERE [p].[ProductId] = @__8__locals2_item_ProductId_0 AND [p].[BatchCode] = @__8__locals2_item_BatchCode_1
+2025-12-04 23:51:30.299 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 200), @p1='?' (DbType = DateTime), @p2='?' (Size = 50) (DbType = AnsiString), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 50) (DbType = AnsiString), @p6='?' (Size = 50) (DbType = AnsiString), @p7='?' (DbType = Int32), @p8='?' (Size = 50), @p9='?' (DbType = DateTime), @p10='?' (DbType = Boolean), @p11='?' (DbType = DateTime), @p12='?' (Size = 255), @p13='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [AuditLogs] ([Action], [CreatedDate], [IPAddress], [NewValues], [OldValues], [RecordId], [TableName], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+INSERT INTO [ProductBatches] ([BatchCode], [ExpiryDate], [IsDeleted], [ManufacturingDate], [Note], [ProductId])
+OUTPUT INSERTED.[Id]
+VALUES (@p8, @p9, @p10, @p11, @p12, @p13);
+2025-12-04 23:51:30.310 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__8__locals1_request_WarehouseId_0='?' (DbType = Int32), @__8__locals2_item_ProductId_1='?' (DbType = Int32), @__batchId_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[BatchId], [i].[ProductId], [i].[Quantity], [i].[RowVersion], [i].[WarehouseId]
+FROM [Inventories] AS [i]
+WHERE [i].[WarehouseId] = @__8__locals1_request_WarehouseId_0 AND [i].[ProductId] = @__8__locals2_item_ProductId_1 AND [i].[BatchId] = @__batchId_2
+2025-12-04 23:51:30.398 +07:00 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (Size = 200), @p1='?' (DbType = DateTime), @p2='?' (Size = 50) (DbType = AnsiString), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (Size = 50) (DbType = AnsiString), @p6='?' (Size = 50) (DbType = AnsiString), @p7='?' (DbType = Int32), @p8='?' (Size = 200), @p9='?' (DbType = DateTime), @p10='?' (Size = 50) (DbType = AnsiString), @p11='?' (Size = 4000), @p12='?' (Size = 4000), @p13='?' (Size = 50) (DbType = AnsiString), @p14='?' (Size = 50) (DbType = AnsiString), @p15='?' (DbType = Int32), @p16='?' (Size = 200), @p17='?' (DbType = DateTime), @p18='?' (Size = 50) (DbType = AnsiString), @p19='?' (Size = 4000), @p20='?' (Size = 4000), @p21='?' (Size = 50) (DbType = AnsiString), @p22='?' (Size = 50) (DbType = AnsiString), @p23='?' (DbType = Int32), @p24='?' (Size = 200), @p25='?' (DbType = DateTime), @p26='?' (Size = 50) (DbType = AnsiString), @p27='?' (Size = 4000), @p28='?' (Size = 4000), @p29='?' (Size = 50) (DbType = AnsiString), @p30='?' (Size = 50) (DbType = AnsiString), @p31='?' (DbType = Int32), @p32='?' (Size = 200), @p33='?' (DbType = DateTime), @p34='?' (Size = 50) (DbType = AnsiString), @p35='?' (Size = 4000), @p36='?' (Size = 4000), @p37='?' (Size = 50) (DbType = AnsiString), @p38='?' (Size = 50) (DbType = AnsiString), @p39='?' (DbType = Int32), @p40='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p41='?' (Size = 50) (DbType = AnsiString), @p42='?' (Size = 500), @p43='?' (Size = 20) (DbType = AnsiString), @p44='?' (DbType = Int64), @p45='?' (DbType = DateTime), @p46='?' (Size = 10) (DbType = AnsiString), @p47='?' (Size = 20) (DbType = AnsiString), @p48='?' (DbType = Int32), @p49='?' (DbType = Int32), @p50='?' (Precision = 18) (Scale = 6) (DbType = Decimal), @p51='?' (DbType = Int32), @p52='?' (Size = 50), @p53='?' (DbType = DateTime), @p54='?' (DbType = DateTime), @p55='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p56='?' (Size = 50) (DbType = AnsiString), @p57='?' (DbType = Int32), @p59='?' (DbType = Int32), @p58='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p60='?' (Size = 8) (DbType = Binary), @p61='?' (DbType = Int32), @p62='?' (DbType = Int32), @p63='?' (Precision = 18) (Scale = 6) (DbType = Decimal), @p64='?' (Size = 50), @p65='?' (DbType = DateTime), @p66='?' (Size = 20) (DbType = AnsiString), @p67='?' (Size = 50), @p68='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+MERGE [AuditLogs] USING (
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, 0),
+(@p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, 1),
+(@p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, 2),
+(@p24, @p25, @p26, @p27, @p28, @p29, @p30, @p31, 3),
+(@p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39, 4)) AS i ([Action], [CreatedDate], [IPAddress], [NewValues], [OldValues], [RecordId], [TableName], [UserId], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([Action], [CreatedDate], [IPAddress], [NewValues], [OldValues], [RecordId], [TableName], [UserId])
+VALUES (i.[Action], i.[CreatedDate], i.[IPAddress], i.[NewValues], i.[OldValues], i.[RecordId], i.[TableName], i.[UserId])
+OUTPUT INSERTED.[Id], i._Position;
+INSERT INTO [CashFlows] ([Amount], [Category], [Description], [PaymentMethod], [ReferenceId], [TransactionDate], [TransactionType], [VoucherCode])
+OUTPUT INSERTED.[Id]
+VALUES (@p40, @p41, @p42, @p43, @p44, @p45, @p46, @p47);
+INSERT INTO [Inventories] ([BatchId], [ProductId], [Quantity], [WarehouseId])
+OUTPUT INSERTED.[Id], INSERTED.[RowVersion]
+VALUES (@p48, @p49, @p50, @p51);
+INSERT INTO [ProductPrices] ([CreatedBy], [EffectiveFrom], [EffectiveTo], [Price], [PriceType], [ProductId])
+OUTPUT INSERTED.[Id]
+VALUES (@p52, @p53, @p54, @p55, @p56, @p57);
+UPDATE [Products] SET [ImportPrice] = @p58
+OUTPUT INSERTED.[RowVersion]
+WHERE [Id] = @p59 AND [RowVersion] = @p60;
+INSERT INTO [StockTransactions] ([BatchId], [ProductId], [Quantity], [ReferenceDoc], [TransactionDate], [TransactionType], [UserCreated], [WarehouseId])
+OUTPUT INSERTED.[Id]
+VALUES (@p61, @p62, @p63, @p64, @p65, @p66, @p67, @p68);
+2025-12-04 23:51:30.411 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-12-04 23:51:30.414 +07:00 [INF] Executed action PaintTileERP.API.Controllers.InventoryController.ImportStock (PaintTileERP.API) in 237.8924ms
+2025-12-04 23:51:30.416 +07:00 [INF] Executed endpoint 'PaintTileERP.API.Controllers.InventoryController.ImportStock (PaintTileERP.API)'
+2025-12-04 23:51:30.416 +07:00 [INF] HTTP POST /api/Inventory/import responded 200 in 244.4537 ms
+2025-12-04 23:51:30.417 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7022/api/Inventory/import - 200 null application/json; charset=utf-8 249.0393ms

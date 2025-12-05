@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaintTileERP.API", "PaintTileERP.API\PaintTileERP.API.csproj", "{04F56D91-DBE9-4873-9442-830F64038473}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaintTileERP.Domain", "PaintTileERP.Domain\PaintTileERP.Domain.csproj", "{7908D6D5-F876-462D-AD66-68D7E5624603}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaintTileERP.Application", "PaintTileERP.Application\PaintTileERP.Application.csproj", "{0F615756-4058-4CE3-BAE0-9340CF65AB02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaintTileERP.Infrastructure", "PaintTileERP.Infrastructure\PaintTileERP.Infrastructure.csproj", "{613BA158-8D26-45E7-B4BB-FB738937C806}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaintTileERP.Shared", "PaintTileERP.Shared\PaintTileERP.Shared.csproj", "{B4FF34F7-8EED-4A77-B480-36F9F5A29B98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04F56D91-DBE9-4873-9442-830F64038473}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04F56D91-DBE9-4873-9442-830F64038473}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04F56D91-DBE9-4873-9442-830F64038473}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04F56D91-DBE9-4873-9442-830F64038473}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7908D6D5-F876-462D-AD66-68D7E5624603}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7908D6D5-F876-462D-AD66-68D7E5624603}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7908D6D5-F876-462D-AD66-68D7E5624603}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7908D6D5-F876-462D-AD66-68D7E5624603}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F615756-4058-4CE3-BAE0-9340CF65AB02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F615756-4058-4CE3-BAE0-9340CF65AB02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F615756-4058-4CE3-BAE0-9340CF65AB02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F615756-4058-4CE3-BAE0-9340CF65AB02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{613BA158-8D26-45E7-B4BB-FB738937C806}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{613BA158-8D26-45E7-B4BB-FB738937C806}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{613BA158-8D26-45E7-B4BB-FB738937C806}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{613BA158-8D26-45E7-B4BB-FB738937C806}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4FF34F7-8EED-4A77-B480-36F9F5A29B98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4FF34F7-8EED-4A77-B480-36F9F5A29B98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4FF34F7-8EED-4A77-B480-36F9F5A29B98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4FF34F7-8EED-4A77-B480-36F9F5A29B98}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D6DC825-2AC6-4175-8126-AABB1BCC3512}
+	EndGlobalSection
+EndGlobal
